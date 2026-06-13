@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# VS Code
+.vscode/
+
+# Database
+database/predictions.db
+
+# Model files (optional)
+# models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+data/training.1600000.processed.noemoticon.csv
